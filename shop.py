@@ -27,3 +27,6 @@ def in_stock(stock, sku):
 
 def sort_by_price(products):
     return sorted(products, key=lambda p: p.price)
+
+def format_price(price):
+    return f"{price:,} Toman"
